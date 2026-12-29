@@ -21,4 +21,4 @@ A simple system to manage student records digitally.
 Open index.html in your browser.
 
 ## Author
-Your Name
+Swarali Karpe
