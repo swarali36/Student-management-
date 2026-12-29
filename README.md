@@ -18,7 +18,8 @@ A simple system to manage student records digitally.
 - JavaScript
 
 ## How to Run
-Open index.html in your browser.
-
-## Author
-Swarali Karpe
+Open index.html in your browser
+# Benefits
+-Easy to use
+-Saves time
+-Reduce manual work
